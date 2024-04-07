@@ -19,4 +19,4 @@ Acceptance criteria
 1. Once per minute program appends the output to the log file activityMonitor.log in the format <unixtime> : <process info>. If the file doesn't exist - the program creates it.
 1. Program supports Linux, macOS, and Windows operating systems.
 
-**Link with PR https://github.com/dilbar-akkaya/node_tasks/pull/2
+**Link with PR https://github.com/dilbar-akkaya/node_tasks/pull/2**
