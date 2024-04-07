@@ -6,7 +6,7 @@ There are tasks from Node.js course.
 1. index.js file is started via npm script command using nodemon
 1. nvm is installed. Two versions of Node.js are installed - LTS one and the latest released one.
 
-****Link with PR https://github.com/dilbar-akkaya/node_tasks/pull/1
+**Link with PR https://github.com/dilbar-akkaya/node_tasks/pull/1**
 There are all screenshots in PR. 
 ## Task 2:
 ### Requirements:
@@ -19,4 +19,4 @@ Acceptance criteria
 1. Once per minute program appends the output to the log file activityMonitor.log in the format <unixtime> : <process info>. If the file doesn't exist - the program creates it.
 1. Program supports Linux, macOS, and Windows operating systems.
 
-****Link with PR https://github.com/dilbar-akkaya/node_tasks/pull/2
+**Link with PR https://github.com/dilbar-akkaya/node_tasks/pull/2
